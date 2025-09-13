@@ -1,15 +1,21 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
+  --background: hsl(30, 38%, 92%);
   --foreground: #171717;
+  --button: hsl(158, 36%, 37%);
+  --buttonhover: hsl(158, 42%, 18%);
+  --graytext: hsl(228, 12%, 48%);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-button: var(--button);
+  --color-buttonhover: var(--buttonhover);
+  --color-graytext: var(--graytext);
+  --font-montserrat: var(--font-montserrat);
+  --font-fraunces: var(--font-fraunces);
 }
 
 @media (prefers-color-scheme: dark) {
